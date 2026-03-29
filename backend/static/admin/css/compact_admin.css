@@ -1,0 +1,38 @@
+/* Compact Django Admin */
+#header {
+    padding: 8px 15px !important;
+}
+
+#header h1 {
+    font-size: 18px !important;
+}
+
+#content {
+    padding: 10px 20px !important;
+}
+
+.module h2, .module caption, .inline-group h2 {
+    padding: 6px 12px !important;
+    font-size: 13px !important;
+}
+
+td, th {
+    padding: 6px 10px !important;
+    font-size: 12px !important;
+}
+
+#changelist .toplinks {
+    margin-bottom: 5px !important;
+}
+
+.results {
+    margin-top: 5px !important;
+}
+
+input[type=text], input[type=password], input[type=email], input[type=url], input[type=number], input[type=tel], textarea, select {
+    padding: 4px 8px !important;
+}
+
+.submit-row {
+    padding: 8px 12px !important;
+}
